@@ -1,0 +1,132 @@
+[14-Nov-2025 15:59:52 Asia/Manila] Payload: {"review_id":45,"worker_id":46,"comment":"always late and never cleans up after work","rating":2}
+[14-Nov-2025 15:59:52 Asia/Manila] Command: "C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe" "C:\xampp\htdocs\capstone\ai_recommend_nlp_multilang.py" < "C:\Windows\Temp\ai_C60F.tmp" 2>&1
+[14-Nov-2025 15:59:53 Asia/Manila] Python output: {
+  "status": "success",
+  "review_id": 45,
+  "worker_id": 46,
+  "rating": 2.0,
+  "comment": "always late and never cleans up after work",
+  "requires_upskilling": true,
+  "recommendation": "🎓 AI-Recommended Training Programs:\n\n1. Time Management for Service Professionals\n2. Efficient Job Planning and Scheduling\n3. Client Communication on Timelines\n4. Professional Worksite Management\n5. Cleanliness and Organization Standards",
+  "recommendations_list": [
+    "Time Management for Service Professionals",
+    "Efficient Job Planning and Scheduling",
+    "Client Communication on Timelines",
+    "Professional Worksite Management",
+    "Cleanliness and Organization Standards"
+  ],
+  "processed_at": "2025-11-14T15:59:52.999370"
+}
+
+[14-Nov-2025 16:07:22 Asia/Manila] Payload: {"review_id":47,"worker_id":46,"comment":"super bad at communication and messy","rating":1}
+[14-Nov-2025 16:07:22 Asia/Manila] Command: "C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe" "C:\xampp\htdocs\capstone\ai_recommend_nlp_multilang.py" < "C:\Windows\Temp\ai_A21C.tmp" 2>&1
+[14-Nov-2025 16:07:22 Asia/Manila] Python output: {
+  "status": "success",
+  "review_id": 47,
+  "worker_id": 46,
+  "rating": 1.0,
+  "comment": "super bad at communication and messy",
+  "requires_upskilling": true,
+  "recommendation": "🎓 AI-Recommended Training Programs:\n\n1. Professional Worksite Management\n2. Cleanliness and Organization Standards\n3. Post-Job Cleanup Procedures\n4. Effective Client Communication\n5. Professional Updates and Reporting",
+  "recommendations_list": [
+    "Professional Worksite Management",
+    "Cleanliness and Organization Standards",
+    "Post-Job Cleanup Procedures",
+    "Effective Client Communication",
+    "Professional Updates and Reporting"
+  ],
+  "processed_at": "2025-11-14T16:07:22.548689"
+}
+
+[14-Nov-2025 16:08:11 Asia/Manila] Payload: {"review_id":48,"worker_id":46,"comment":"super bad at communication and messy","rating":1}
+[14-Nov-2025 16:08:11 Asia/Manila] Command: "C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe" "C:\xampp\htdocs\capstone\ai_recommend_nlp_multilang.py" < "C:\Windows\Temp\ai_6147.tmp" 2>&1
+[14-Nov-2025 16:08:11 Asia/Manila] Python output: {
+  "status": "success",
+  "review_id": 48,
+  "worker_id": 46,
+  "rating": 1.0,
+  "comment": "super bad at communication and messy",
+  "requires_upskilling": true,
+  "recommendation": "🎓 AI-Recommended Training Programs:\n\n1. Professional Worksite Management\n2. Cleanliness and Organization Standards\n3. Post-Job Cleanup Procedures\n4. Effective Client Communication\n5. Professional Updates and Reporting",
+  "recommendations_list": [
+    "Professional Worksite Management",
+    "Cleanliness and Organization Standards",
+    "Post-Job Cleanup Procedures",
+    "Effective Client Communication",
+    "Professional Updates and Reporting"
+  ],
+  "processed_at": "2025-11-14T16:08:11.476659"
+}
+
+[14-Nov-2025 16:11:43 Asia/Manila] Payload: {"review_id":49,"worker_id":46,"comment":"bad at communication and super messy","rating":1}
+[14-Nov-2025 16:11:43 Asia/Manila] Command: "C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe" "C:\xampp\htdocs\capstone\ai_recommend_nlp_multilang.py" < "C:\Windows\Temp\ai_9CAC.tmp" 2>&1
+[14-Nov-2025 16:11:43 Asia/Manila] Python output: {
+  "status": "success",
+  "review_id": 49,
+  "worker_id": 46,
+  "rating": 1.0,
+  "comment": "bad at communication and super messy",
+  "requires_upskilling": true,
+  "recommendation": "🎓 AI-Recommended Training Programs:\n\n1. Professional Worksite Management\n2. Cleanliness and Organization Standards\n3. Post-Job Cleanup Procedures\n4. Effective Client Communication\n5. Professional Updates and Reporting",
+  "recommendations_list": [
+    "Professional Worksite Management",
+    "Cleanliness and Organization Standards",
+    "Post-Job Cleanup Procedures",
+    "Effective Client Communication",
+    "Professional Updates and Reporting"
+  ],
+  "processed_at": "2025-11-14T16:11:43.297404"
+}
+
+[14-Nov-2025 16:13:16 Asia/Manila] Payload: {"review_id":50,"worker_id":46,"comment":"bad at communication and super messy at working didnt even clean up","rating":1}
+[14-Nov-2025 16:13:16 Asia/Manila] Command: "C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe" "C:\xampp\htdocs\capstone\ai_recommend_nlp_multilang.py" < "C:\Windows\Temp\ai_72A.tmp" 2>&1
+[14-Nov-2025 16:13:16 Asia/Manila] Python output: {
+  "status": "success",
+  "review_id": 50,
+  "worker_id": 46,
+  "rating": 1.0,
+  "comment": "bad at communication and super messy at working didnt even clean up",
+  "requires_upskilling": true,
+  "recommendation": "🎓 AI-Recommended Training Programs:\n\n1. Professional Worksite Management\n2. Cleanliness and Organization Standards\n3. Post-Job Cleanup Procedures\n4. Effective Client Communication\n5. Professional Updates and Reporting",
+  "recommendations_list": [
+    "Professional Worksite Management",
+    "Cleanliness and Organization Standards",
+    "Post-Job Cleanup Procedures",
+    "Effective Client Communication",
+    "Professional Updates and Reporting"
+  ],
+  "processed_at": "2025-11-14T16:13:16.087897"
+}
+
+[14-Nov-2025 16:21:52 Asia/Manila] Payload: {"review_id":51,"worker_id":46,"comment":"bad at work","rating":1}
+[14-Nov-2025 16:21:52 Asia/Manila] Command: "C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe" "C:\xampp\htdocs\capstone\ai_recommend_nlp_multilang.py" < "C:\Windows\Temp\ai_EA36.tmp" 2>&1
+[14-Nov-2025 16:21:52 Asia/Manila] Python output: {
+  "status": "success",
+  "review_id": 51,
+  "worker_id": 46,
+  "rating": 1.0,
+  "comment": "bad at work",
+  "requires_upskilling": true,
+  "recommendation": "Recommended Training Programs:\n\n1. Comprehensive Skills Assessment\n2. Professional Development Fundamentals\n3. Service Quality Improvement Program",
+  "recommendations_list": [
+    "Comprehensive Skills Assessment",
+    "Professional Development Fundamentals",
+    "Service Quality Improvement Program"
+  ],
+  "processed_at": "2025-11-14T16:21:52.967715"
+}
+
+[14-Nov-2025 22:07:42 Asia/Manila] Payload: {"review_id":52,"worker_id":46,"comment":"Good worker","rating":3}
+[14-Nov-2025 22:07:42 Asia/Manila] Command: "C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe" "C:\xampp\htdocs\capstone\ai_recommend_nlp_multilang.py" < "C:\Windows\Temp\ai_8667.tmp" 2>&1
+[14-Nov-2025 22:07:42 Asia/Manila] Python output: {
+  "status": "success",
+  "review_id": 52,
+  "worker_id": 46,
+  "rating": 3.0,
+  "comment": "Good worker",
+  "requires_upskilling": false,
+  "recommendation": "📚 Continue improving your skills through practice and learning.",
+  "recommendations_list": [],
+  "processed_at": "2025-11-14T22:07:42.324916"
+}
+
